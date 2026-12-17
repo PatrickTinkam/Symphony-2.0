@@ -1,8 +1,12 @@
+<img src="symphony.png" align="right" width="96" height="96" alt="Symphony’s Nysa black hole icon">
+
 # Symphony 2.0
 
 Watch four spacefaring factions clash in real time on your Android home screen. Choose the fleets, preview the opening warp jumps, then follow a single ship or let the whole battle play out as a live wallpaper.
 
-**[Download Alpha 16 for Android · APK, 42.3 MB](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha16/Symphony-2.0-Alpha-16-124672830.apk)** · [ZIP fallback, 42.0 MB](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha16/Symphony-2.0-Alpha-16-124672830.zip) · [Release notes](https://github.com/PatrickTinkam/Symphony-2.0/releases/tag/v2.0.0-alpha16)
+**[Download Alpha 16 for Android · APK, 42.6 MB](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha16-124676194/Symphony-2.0-Alpha-16-124676194.apk)** · [ZIP fallback, 42.3 MB](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha16-124676194/Symphony-2.0-Alpha-16-124676194.zip) · [Release notes](https://github.com/PatrickTinkam/Symphony-2.0/releases/tag/v2.0.0-alpha16-124676194)
+
+Look for Nysa’s black hole on your home screen. This Alpha 16 update adds the new app icon and a monochrome version for Android’s themed icons.
 
 ## Install or update
 
@@ -20,9 +24,9 @@ This is an Android alpha for testing. Live wallpaper availability depends on the
 
 ## Build details
 
-- Version `2.0.0-alpha16` · Android version code `124672830`
+- Version `2.0.0-alpha16` · Android version code `124676194`
 - Package `com.iteration13.projectsymphony`
-- APK SHA-256 `341d37f4b674d70f9d557e3da7d43a89e05b0cc87cb548b25b1e99cb8a3323c7`
-- ZIP SHA-256 `7f88bd8312f012c5e52438205eaf8dbf98bb14cb1275de20fef97196dcd4b1d4`
+- APK SHA-256 `bcfa3c45b4f6850cc76013cfe2a48cda7cb366165c8cf9d828f4c08b14451939`
+- ZIP SHA-256 `08200b08a1ab2cd4945cb092292a9af4c080ff8aea9f178070a64a99cb41d089`
 
-The ZIP contains the same signed APK. GitHub’s automatically generated source archives contain this download guide only.
+The ZIP contains the same signed APK. GitHub’s automatically generated source archives contain the download guide and app icon only.
