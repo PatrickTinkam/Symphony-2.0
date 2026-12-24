@@ -4,9 +4,9 @@
 
 Watch four spacefaring factions clash in real time on your Android home screen. Choose the fleets, preview the opening warp jumps, then follow a single ship or let the whole battle play out as a live wallpaper.
 
-**[Download Alpha 17 for Android · APK, 42.7 MB](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha17-124853740/Symphony-2.0-Alpha-17-124853740.apk)** · [ZIP fallback, 42.4 MB](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha17-124853740/Symphony-2.0-Alpha-17-124853740.zip) · [Release notes](https://github.com/PatrickTinkam/Symphony-2.0/releases/tag/v2.0.0-alpha17-124853740)
+**[Download Alpha 18 for Android · APK, 42.7 MB](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha18-125829806/Symphony-2.0-Alpha-18-125829806.apk)** · [ZIP fallback, 42.4 MB](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha18-125829806/Symphony-2.0-Alpha-18-125829806.zip) · [Release notes](https://github.com/PatrickTinkam/Symphony-2.0/releases/tag/v2.0.0-alpha18-125829806)
 
-Alpha 17 adds six cinematic scenarios with optional radio captions, missiles, torpedoes and four kinds of point defense. Start a new battle to see the new defenses. Continuing a save keeps that battle’s original rules.
+Alpha 18 adds a custom battle editor, saved wallpaper rotations and a Director camera. All six cinematic scenarios now have radio exchanges that respond to the battle. The faction previously called Meridian is now the **Thessari**.
 
 ## Install or update
 
@@ -16,19 +16,18 @@ Alpha 17 adds six cinematic scenarios with optional radio captions, missiles, to
 
 ## What to try
 
-- **The Evacuation** opens with three transports leaving the planet. Watch the Asterion escorts try to stop incoming missiles.
-- **First Contact** rewards a close look at the debris when the survey fleet arrives.
-- Choose **Matchups & scenarios → Scenarios** to play a story. Radio captions start on in the simulator.
-- Choose **Live wallpaper → Scenarios → Cinematic** to add stories to your wallpaper. Use **Preview** to try one. Turn on **Radio captions** in **Display** if you want them on the home screen, then save your choices.
-- Open **Fleet Archive** to learn how Asterion lasers, Halcyon flak, Meridian gravity fields and Vesper organisms protect nearby ships.
+- Open **Choose a battle → Custom** or **New battle → Custom**. Pick an empty slot to try three Thessari ships against a Vesper swarm. Adjust the fleets, preview the fight, then save it.
+- Open **Scenarios** in the battle menu. Watch the debris in **First Contact** or listen for the final roll call in **The Battle of Caelum**. Radio captions are on by default in the simulator.
+- Set **Settings → Camera** to **Director** to follow key moments in combat.
+- Use **Live wallpaper → Custom mix → Saved** to add a custom battle. Tap **Only** to play it on repeat. Use **Stories** to add cinematic scenarios. Enable wallpaper captions under **Display** and save your choices.
 
 This is an Android alpha for testing. Live wallpaper availability depends on the device and launcher. The app requires Android 5.0 or later and OpenGL ES 2.0.
 
 ## Build details
 
-- Version `2.0.0-alpha17` · Android version code `124853740`
+- Version `2.0.0-alpha18` · Android version code `125829806`
 - Package `com.iteration13.projectsymphony`
-- APK SHA-256 `3cd460482292404b7f3c9789950acf09579cc79b4e8e3ef894cb91c32999ca28`
-- ZIP SHA-256 `faa1f5798738fe3a56b15fe2384a53030c0f8bf6f60af614108b9ed83cb5ae2a`
+- APK SHA-256 `c3992901f65b1403482a71b8d182705f62342dc1832148cdd271af949fca6b38`
+- ZIP SHA-256 `a6f85cb1c625358cc21f22217f9645f422528adddb49b63b7950db6674352c7c`
 
 The ZIP contains the same signed APK. GitHub’s automatically generated source archives contain the download guide and app icon only.
