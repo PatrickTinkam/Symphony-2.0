@@ -4,9 +4,9 @@
 
 Watch four spacefaring factions clash in real time on your Android home screen. Choose the fleets, preview the opening warp jumps, then follow a single ship or let the whole battle play out as a live wallpaper.
 
-**[Download Alpha 21 for Android · APK](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha21-125905866/Symphony-2.0-Alpha-21-125905866.apk)** · [ZIP fallback](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha21-125905866/Symphony-2.0-Alpha-21-125905866.zip) · [Release notes](https://github.com/PatrickTinkam/Symphony-2.0/releases/tag/v2.0.0-alpha21-125905866)
+**[Download Alpha 22 for Android · APK](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha22-125910944/Symphony-2.0-Alpha-22-125910944.apk)** · [ZIP fallback](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha22-125910944/Symphony-2.0-Alpha-22-125910944.zip) · [Release notes](https://github.com/PatrickTinkam/Symphony-2.0/releases/tag/v2.0.0-alpha22-125910944)
 
-Alpha 21 introduces **Music Mode**. Each fleet has its own sound, and gunfire, interceptions and warp jumps shape the music as you watch. The Conductor listens for weapons charging and follows the exchange of fire. It starts on, and you can switch it off during a battle.
+Alpha 22 gives weapons and shields a new look. Watch a Thessari dreadnought pull incoming fire into orbit, or follow an Asterion escort and see its shield light up where a shot lands.
 
 ## Install or update
 
@@ -16,9 +16,10 @@ Alpha 21 introduces **Music Mode**. Each fleet has its own sound, and gunfire, i
 
 ## What to try
 
+- Set **Settings → Fleet size** to **Balanced Grand** and start a Thessari–Asterion matchup. Follow a Thessari dreadnought for **Event Horizon** or an Asterion cruiser for **Refractor Array**.
 - Open **Music Mode** and tap **Play with music** or **Resume with music**. Try Caelum to hear Vesper’s dark bowed strings and trip-hop against the Thessari choir. Tap **Music** during the fight to change styles or adjust the volume. Live wallpaper stays silent.
 - Open **Choose a battle → Custom** or **New battle → Custom**. Pick an empty slot to try three Thessari ships against a Vesper swarm. Adjust the fleets, preview the fight, then save it.
-- Open **Scenarios** in the battle menu. Watch the debris in **First Contact** or listen for the final roll call in **The Battle of Caelum**. Radio captions are on by default in the simulator.
+- Open **Scenarios** in the battle menu. Watch the debris in **First Contact** or watch for the final roll call in **The Battle of Caelum**. Radio captions are on by default in the simulator.
 - Set **Settings → Camera** to **Director** to follow key moments in combat.
 - Use **Live wallpaper → Custom mix → Saved** to add a custom battle. Tap **Only** to play it on repeat. Use **Stories** to add cinematic scenarios. Enable wallpaper captions under **Display** and save your choices.
 
@@ -26,9 +27,9 @@ This is an Android alpha for testing. Live wallpaper availability depends on the
 
 ## Build details
 
-- Version `2.0.0-alpha21` · Android version code `125905866`
+- Version `2.0.0-alpha22` · Android version code `125910944`
 - Package `com.iteration13.projectsymphony`
-- APK SHA-256 `9f6cf07d8dbb13ab0dcb96b30e01dafd52450bc782ccfb8f0bd4eaaa38fe3e22`
-- ZIP SHA-256 `06e45c5427befaa0cd653e2dcd701669202563e4473529828cf3b07fe548d7e2`
+- APK SHA-256 `10412a31d3088d4c9bba9520f9573fe192725e30ea8be537e08ca75dcb475d71`
+- ZIP SHA-256 `bfe71766162449ea683710d6c8bab6ad4e0fe891ac30edc16349c3b57dbee941`
 
 The ZIP contains the same signed APK. GitHub’s automatically generated source archives contain the download guide and app icon only.
