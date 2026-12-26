@@ -4,9 +4,9 @@
 
 Watch four spacefaring factions clash in real time on your Android home screen. Choose the fleets, preview the opening warp jumps, then follow a single ship or let the whole battle play out as a live wallpaper.
 
-**[Download Alpha 23 for Android · APK](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha23-125917882/Symphony-2.0-Alpha-23-125917882.apk)** · [ZIP fallback](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha23-125917882/Symphony-2.0-Alpha-23-125917882.zip) · [Release notes](https://github.com/PatrickTinkam/Symphony-2.0/releases/tag/v2.0.0-alpha23-125917882)
+**[Download Alpha 24 for Android · APK](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha24-126156798/Symphony-2.0-Alpha-24-126156798.apk)** · [ZIP fallback](https://github.com/PatrickTinkam/Symphony-2.0/releases/download/v2.0.0-alpha24-126156798/Symphony-2.0-Alpha-24-126156798.zip) · [Release notes](https://github.com/PatrickTinkam/Symphony-2.0/releases/tag/v2.0.0-alpha24-126156798)
 
-Alpha 23 brings new weapon and shield effects to Halcyon and Vesper. Watch a Halcyon dreadnought extend its four gun batteries, then look for the iris opening at the center of a Vesper swarm.
+In Alpha 24, only one fleet plays the music at a time. Closely matched fleets trade solos. When a counterattack turns the battle, the music can change hands with it.
 
 ## Install or update
 
@@ -16,8 +16,9 @@ Alpha 23 brings new weapon and shield effects to Halcyon and Vesper. Watch a Hal
 
 ## What to try
 
-- Set **Settings → Fleet size** to **Balanced Grand** and start a Halcyon–Vesper battle. Watch how a hit closes orange panels around a Halcyon hull or lights up the veins in a Vesper shield. Follow the dreadnoughts for **Siege Configuration** and **Hive Awakening**.
-- Open **Music Mode** and tap **Play with music** or **Resume with music**. Try Caelum to hear Vesper’s dark bowed strings and trip-hop against the Thessari choir. Tap **Music** during the fight to change styles or adjust the volume. Live wallpaper stays silent.
+- Open **Music Mode**, leave **Conductor** on and tap **Play with music** or **Resume with music**. Try Pyra for Asterion’s orchestra and Halcyon’s industrial metal, or Caelum for Vesper’s trip-hop and the Thessari choir. Tap **Music** during a battle to change styles or volume. Live wallpaper stays silent.
+- Set **Settings → Fleet size** to **Balanced Grand** and start a new battle at Nysa. Both fleets now start with 59 ships. Saved battles keep their original fleets.
+- Open a ship in the **Fleet Archive**. Scroll down and rotate or unfold your device to keep reading from the same place.
 - Open **Choose a battle → Custom** or **New battle → Custom**. Pick an empty slot to try three Thessari ships against a Vesper swarm. Adjust the fleets, preview the fight, then save it.
 - Open **Scenarios** in the battle menu. Watch the debris in **First Contact** or watch for the final roll call in **The Battle of Caelum**. Radio captions are on by default in the simulator.
 - Set **Settings → Camera** to **Director** to follow key moments in combat.
@@ -27,9 +28,9 @@ This is an Android alpha for testing. Live wallpaper availability depends on the
 
 ## Build details
 
-- Version `2.0.0-alpha23` · Android version code `125917882`
+- Version `2.0.0-alpha24` · Android version code `126156798`
 - Package `com.iteration13.projectsymphony`
-- APK SHA-256 `7a008c886fa257ea36c264b1b134b9236f14a4a0d24fd8588b4c26abccdc6330`
-- ZIP SHA-256 `9bb82386d5e8674c257c776235e65abaec00ceccb5e5e26414aa84719ebcce28`
+- APK SHA-256 `20f40347d24a90606563dd8b1713084d83c026b32c93ec0007b8e35424db00f6`
+- ZIP SHA-256 `0ad598677a0a5520485011067ba3af8bbf3897ef422861d09a7d8cf42abee2f1`
 
 The ZIP contains the same signed APK. GitHub’s automatically generated source archives contain the download guide and app icon only.
